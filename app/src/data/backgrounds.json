@@ -1,0 +1,219 @@
+[
+  {
+    "id": "sun-sunrise",
+    "file": "/bg/sun-sunrise.svg",
+    "category": "day",
+    "day": 0,
+    "textLight": true
+  },
+  {
+    "id": "sun-flowers",
+    "file": "/bg/sun-flowers.svg",
+    "category": "day",
+    "day": 0,
+    "textLight": true
+  },
+  {
+    "id": "sun-soft",
+    "file": "/bg/sun-soft.svg",
+    "category": "day",
+    "day": 0,
+    "textLight": true
+  },
+  {
+    "id": "mon-sunrise",
+    "file": "/bg/mon-sunrise.svg",
+    "category": "day",
+    "day": 1,
+    "textLight": true
+  },
+  {
+    "id": "mon-flowers",
+    "file": "/bg/mon-flowers.svg",
+    "category": "day",
+    "day": 1,
+    "textLight": true
+  },
+  {
+    "id": "mon-soft",
+    "file": "/bg/mon-soft.svg",
+    "category": "day",
+    "day": 1,
+    "textLight": true
+  },
+  {
+    "id": "tue-sunrise",
+    "file": "/bg/tue-sunrise.svg",
+    "category": "day",
+    "day": 2,
+    "textLight": true
+  },
+  {
+    "id": "tue-flowers",
+    "file": "/bg/tue-flowers.svg",
+    "category": "day",
+    "day": 2,
+    "textLight": true
+  },
+  {
+    "id": "tue-soft",
+    "file": "/bg/tue-soft.svg",
+    "category": "day",
+    "day": 2,
+    "textLight": true
+  },
+  {
+    "id": "wed-sunrise",
+    "file": "/bg/wed-sunrise.svg",
+    "category": "day",
+    "day": 3,
+    "textLight": true
+  },
+  {
+    "id": "wed-flowers",
+    "file": "/bg/wed-flowers.svg",
+    "category": "day",
+    "day": 3,
+    "textLight": true
+  },
+  {
+    "id": "wed-soft",
+    "file": "/bg/wed-soft.svg",
+    "category": "day",
+    "day": 3,
+    "textLight": true
+  },
+  {
+    "id": "thu-sunrise",
+    "file": "/bg/thu-sunrise.svg",
+    "category": "day",
+    "day": 4,
+    "textLight": true
+  },
+  {
+    "id": "thu-flowers",
+    "file": "/bg/thu-flowers.svg",
+    "category": "day",
+    "day": 4,
+    "textLight": true
+  },
+  {
+    "id": "thu-soft",
+    "file": "/bg/thu-soft.svg",
+    "category": "day",
+    "day": 4,
+    "textLight": true
+  },
+  {
+    "id": "fri-sunrise",
+    "file": "/bg/fri-sunrise.svg",
+    "category": "day",
+    "day": 5,
+    "textLight": true
+  },
+  {
+    "id": "fri-flowers",
+    "file": "/bg/fri-flowers.svg",
+    "category": "day",
+    "day": 5,
+    "textLight": true
+  },
+  {
+    "id": "fri-soft",
+    "file": "/bg/fri-soft.svg",
+    "category": "day",
+    "day": 5,
+    "textLight": true
+  },
+  {
+    "id": "sat-sunrise",
+    "file": "/bg/sat-sunrise.svg",
+    "category": "day",
+    "day": 6,
+    "textLight": true
+  },
+  {
+    "id": "sat-flowers",
+    "file": "/bg/sat-flowers.svg",
+    "category": "day",
+    "day": 6,
+    "textLight": true
+  },
+  {
+    "id": "sat-soft",
+    "file": "/bg/sat-soft.svg",
+    "category": "day",
+    "day": 6,
+    "textLight": true
+  },
+  {
+    "id": "dharma-1",
+    "file": "/bg/dharma-1.svg",
+    "category": "dharma",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "dharma-2",
+    "file": "/bg/dharma-2.svg",
+    "category": "dharma",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "dharma-3",
+    "file": "/bg/dharma-3.svg",
+    "category": "dharma",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "dharma-4",
+    "file": "/bg/dharma-4.svg",
+    "category": "dharma",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "dharma-5",
+    "file": "/bg/dharma-5.svg",
+    "category": "dharma",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "flower-1",
+    "file": "/bg/flower-1.svg",
+    "category": "flower",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "flower-2",
+    "file": "/bg/flower-2.svg",
+    "category": "flower",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "flower-3",
+    "file": "/bg/flower-3.svg",
+    "category": "flower",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "flower-4",
+    "file": "/bg/flower-4.svg",
+    "category": "flower",
+    "day": null,
+    "textLight": true
+  },
+  {
+    "id": "flower-5",
+    "file": "/bg/flower-5.svg",
+    "category": "flower",
+    "day": null,
+    "textLight": true
+  }
+]
