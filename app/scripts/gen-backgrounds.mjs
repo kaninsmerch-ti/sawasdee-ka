@@ -190,7 +190,9 @@ const FLOWERS = [
 ]
 FLOWERS.forEach((p, i) => {
   const r = rng(seed++)
-  const defs = gradient('g', p.g, 45)
+  // Build defs first (including shade gradient) so body can reference url(#shade).
+  let defs = gradient('g', p.g, 45)
+  defs += `<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.05"/><stop offset="1" stop-color="#000" stop-opacity="0.35"/></linearGradient>`
   let body = `<rect width="${W}" height="${H}" fill="url(#g)"/>`
   body += bokeh(r, 16, '#ffffff', 40, 160)
   for (let k = 0; k < 14; k++) {
@@ -203,8 +205,7 @@ FLOWERS.forEach((p, i) => {
   }
   // Darken the lower half slightly so white text stays readable.
   body += `<rect width="${W}" height="${H}" fill="url(#shade)"/>`
-  const defs2 = defs + `<linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.05"/><stop offset="1" stop-color="#000" stop-opacity="0.35"/></linearGradient>`
-  emit(`flower-${i + 1}`, 'flower', null, svg(defs2, body))
+  emit(`flower-${i + 1}`, 'flower', null, svg(defs, body))
 })
 
 writeFileSync(join(ROOT, 'src', 'data', 'backgrounds.json'), JSON.stringify(manifest, null, 2))

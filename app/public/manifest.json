@@ -1,0 +1,14 @@
+{
+  "name": "สวัสดีทุกวัน",
+  "short_name": "สวัสดีทุกวัน",
+  "description": "รูปสวัสดีตอนเช้า สำหรับส่งไลน์ ฟรี มีทั้งธรรมะ คำคม กำลังใจ ดอกไม้ เปลี่ยนตามวัน",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#fff7e0",
+  "background_color": "#fffaf0",
+  "lang": "th",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -52,6 +52,12 @@ export function Home({ go }: { go: (hash: string) => void }) {
           </button>
         ))}
       </div>
+
+      <footer className="site-footer">
+        <a href="#/about">เกี่ยวกับเรา</a>
+        <span>·</span>
+        <a href="#/privacy">ความเป็นส่วนตัว</a>
+      </footer>
     </div>
   )
 }

@@ -15,7 +15,7 @@ export function Thumb({ item, onClick }: { item: CatalogItem; onClick: () => voi
   }, [item])
   return (
     <button className="thumb" onClick={onClick} aria-label={`${item.greeting} ${item.quote}`}>
-      {src ? <img src={src} alt="" /> : null}
+      {src ? <img src={src} alt="" /> : <div className="thumb-placeholder" />}
     </button>
   )
 }

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { findItem } from '../data/catalog'
 import { logEvent } from '../lib/analytics'
 import { composeToBlob, composeToCanvas } from '../lib/compose'
+import { imageDescription } from '../lib/describe'
 import { downloadImage, isIOS, isInLine, shareImage } from '../lib/share'
 
 const NAME_KEY = 'sawasdee_name'
@@ -124,6 +125,10 @@ export function ImageView({ id, go }: { id: string; go: (hash: string) => void }
       </div>
 
       {preview ? <img className="preview" src={preview} alt={item.quote} /> : <div className="preview loading">กำลังโหลด...</div>}
+
+      <div className="image-desc">
+        <p>{imageDescription(item.id)}</p>
+      </div>
 
       <div className="name-row">
         <label htmlFor="name">✏️ ใส่ชื่อของคุณ (ไม่ใส่ก็ได้)</label>
