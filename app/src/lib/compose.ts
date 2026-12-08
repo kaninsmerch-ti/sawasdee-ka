@@ -21,6 +21,10 @@ export function ensureFonts(): Promise<void> {
       document.fonts.load(`600 48px "${FONT_BODY}"`),
       document.fonts.load(`700 48px "${FONT_NAME}"`),
     ]).then(() => undefined)
+    // Timeout after 5 s — proceed with whatever fonts are available so the app
+    // never gets stuck on "กำลังเตรียมรูป..." when Google Fonts is slow/blocked.
+    const timeout = new Promise<void>((resolve) => setTimeout(resolve, 5000))
+    fontsReady = Promise.race([fontsReady, timeout])
   }
   return fontsReady
 }
